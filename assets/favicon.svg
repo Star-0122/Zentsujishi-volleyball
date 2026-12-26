@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="善通寺市ジュニアバレーボールクラブ ロゴ">
+  <title>善通寺市ジュニアバレーボールクラブ</title>
+  <circle cx="32" cy="32" r="29" fill="#6FA3B8" />
+  <circle cx="32" cy="32" r="25" fill="#FFFFFF" />
+  <path d="M12.5 22.5 C24 27, 36 27, 51.5 22.5" fill="none" stroke="#6FA3B8" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M10.5 36 C22 30, 38 30, 53.5 36" fill="none" stroke="#A7C4CE" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M26 7.8 C20 22, 20 42, 26 56.2" fill="none" stroke="#6FA3B8" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M38 7.8 C44 22, 44 42, 38 56.2" fill="none" stroke="#A7C4CE" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
